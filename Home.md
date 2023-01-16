@@ -1,1 +1,1 @@
-Welcome to the test-wiki wiki!
+Guide to deploying the easyHotel mobile app. 

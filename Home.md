@@ -1,1 +1,1 @@
-Guide to deploying the easyHotel mobile app. 
+Welcome to easyHotel mobile app's wiki.

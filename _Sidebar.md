@@ -1,11 +1,11 @@
-## iOS
+## iOS Deploy
 
-- [[GitHub Actions]]
-- [[Locally]]
-- [[Fastlane]]
+- [[iOS Deploy with GitHub Actions]]
+- [[iOS Deploy using Local]]
+- [[iOS Fastlane]]
 
-## Android
+## Android Deploy
 
-- [[GitHub Actions]]
-- [[Locally]]
-- [[Fastlane]]
+- [[Android Deploy with GitHub Actions]]
+- [[Android Deploy using Locally]]
+- [[Android Fastlane]]
